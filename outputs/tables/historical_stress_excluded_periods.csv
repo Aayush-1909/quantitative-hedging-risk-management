@@ -1,0 +1,3 @@
+Window_Trading_Days,Start_Date,End_Date,Available_Observations,Reason
+60,2022-04-05,2022-06-30,0,Incomplete backtest coverage
+20,2022-04-12,2022-05-12,0,Incomplete backtest coverage

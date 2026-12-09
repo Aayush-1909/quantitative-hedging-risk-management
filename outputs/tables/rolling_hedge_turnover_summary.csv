@@ -1,0 +1,5 @@
+Strategy,Observations,Total Contracts Traded,Average Contracts Traded per Day,Days with Position Changes,Rollover Days,Maximum Contracts Traded in One Day
+Reliance Fixed Hedge,980,616.0,0.6285714285714286,26,48,24.0
+Reliance Rolling Hedge,980,665.0,0.6785714285714286,57,48,26.0
+Portfolio Fixed Hedge,980,671.0,0.6846938775510204,9,48,28.0
+Portfolio Rolling Hedge,980,677.0,0.6908163265306122,34,48,26.0

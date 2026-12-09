@@ -1,0 +1,21 @@
+Portfolio,Strategy,Method,Cost_Scenario,Stress_Windows,Average_Stress_Return_pct,Worst_Stress_Return_pct,Average_Protection_pp,Best_Protection_pp,Worst_Protection_pp
+Diversified Portfolio,2% OTM Protective Put,Options,Base,8,0.1546,-3.3327,15.3738,17.9837,11.2202
+Diversified Portfolio,2% OTM Protective Put,Options,Conservative,8,0.1546,-3.3327,15.3738,17.9837,11.2202
+Diversified Portfolio,5% OTM Protective Put,Options,Base,8,8.5672,3.0838,23.7864,29.1749,17.1706
+Diversified Portfolio,5% OTM Protective Put,Options,Conservative,8,8.5672,3.0838,23.7864,29.1749,17.1706
+Diversified Portfolio,ATM Protective Put,Options,Base,8,-5.9246,-9.6177,9.2946,10.7725,7.0954
+Diversified Portfolio,ATM Protective Put,Options,Conservative,8,-5.9246,-9.6177,9.2946,10.7725,7.0954
+Diversified Portfolio,Rolling Futures Hedge,Futures,High (2 bps),8,-10.0949,-14.0922,5.1243,5.4992,4.7417
+Diversified Portfolio,Rolling Futures Hedge,Futures,Low (0.5 bps),8,-10.075,-14.0598,5.1442,5.5116,4.7467
+Diversified Portfolio,Rolling Futures Hedge,Futures,Moderate (1 bp),8,-10.0816,-14.0706,5.1376,5.5074,4.7467
+Diversified Portfolio,Unhedged,Unhedged,No hedge,8,-15.2192,-19.4227,0.0,0.0,0.0
+Reliance,2% OTM Protective Put,Options,Base,8,15.6213,12.0627,22.9834,26.2575,16.6549
+Reliance,2% OTM Protective Put,Options,Conservative,8,15.6213,12.0627,22.9834,26.2575,16.6549
+Reliance,5% OTM Protective Put,Options,Base,8,27.2431,21.1721,34.6052,42.8565,25.0921
+Reliance,5% OTM Protective Put,Options,Conservative,8,27.2431,21.1721,34.6052,42.8565,25.0921
+Reliance,ATM Protective Put,Options,Base,8,6.6362,1.7202,13.9983,15.6699,10.6333
+Reliance,ATM Protective Put,Options,Conservative,8,6.6362,1.7202,13.9983,15.6699,10.6333
+Reliance,Rolling Futures Hedge,Futures,High (2 bps),8,-0.485,-7.2941,6.8771,7.306,6.3811
+Reliance,Rolling Futures Hedge,Futures,Low (0.5 bps),8,-0.4563,-7.2459,6.9058,7.3292,6.3811
+Reliance,Rolling Futures Hedge,Futures,Moderate (1 bp),8,-0.4659,-7.262,6.8962,7.3163,6.3811
+Reliance,Unhedged,Unhedged,No hedge,8,-7.3621,-13.9497,0.0,0.0,0.0

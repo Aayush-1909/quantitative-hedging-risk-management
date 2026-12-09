@@ -1,0 +1,4 @@
+Strategy,Trade_Date,Spot_Price,Expiry,Days_To_Expiry,Target_Strike,Actual_Strike,Closing_Premium,Settlement_Premium,Trading_Volume,Open_Interest
+ATM,2026-10-23,22600.0,2026-11-23,31,22600.0,22600.0,392.55,392.55,24258,1766180
+2% OTM,2026-10-23,22600.0,2026-11-23,31,22148.0,22150.0,239.25,239.25,450,52260
+5% OTM,2026-10-23,22600.0,2026-11-23,31,21470.0,21450.0,102.1,102.1,178,17225

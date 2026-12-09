@@ -1,0 +1,12 @@
+Parameter,Value
+Simulation method,Moving Block Bootstrap
+Number of simulations,10000
+Trading days per simulation,252
+Historical block length,20
+Initial capital (INR),10000000
+Confidence level,0.95
+Random seed,42
+Historical observations,980
+Start date,2022-11-01
+End date,2026-10-23
+Net futures transaction cost scenario,Moderate (1 bp)
