@@ -1,5 +1,9 @@
 # Quantitative Evaluation of Derivative-Based Hedging Strategies in the Indian Equity Market
 
+## Research Report
+
+**Full Research Report:** [Download the Quantitative Hedging Research Report](report/Quantitative_Hedging_Research_Report.docx)
+
 ## Project Overview
 
 This research project evaluates the effectiveness of derivative-based hedging strategies in managing downside risk in the Indian equity market.
