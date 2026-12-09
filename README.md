@@ -177,3 +177,53 @@ The following figures summarise key findings from the historical risk analysis a
 ![Block Bootstrap Volatility Comparison](outputs/charts/block_bootstrap_all_strategies_volatility.png)
 
 ![Block Bootstrap Expected Shortfall Comparison](outputs/charts/block_bootstrap_all_strategies_es.png)
+
+
+## Installation and Reproducibility
+
+### Prerequisites
+
+- Python 3.10 or later
+- Git
+- Visual Studio Code (recommended)
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Aayush-1909/quantitative-hedging-risk-management.git
+cd quantitative-hedging-risk-management
+```
+
+### 2. Create a Virtual Environment
+
+```bash
+python -m venv .venv
+```
+
+### 3. Activate the Environment
+
+Windows PowerShell:
+
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+### 4. Install Dependencies
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+### 5. Run the Analysis
+
+The research scripts are available in the `src/` directory.
+
+Run individual scripts from the project root after ensuring their required input datasets are available.
+
+For example:
+
+```bash
+python src/risk_analysis.py
+```
+
+**Note:** The project uses historical market datasets and intermediate processed files. The complete raw options archive is not included in the repository because of its size. Some scripts therefore require the corresponding source datasets to be obtained and processed before execution.
