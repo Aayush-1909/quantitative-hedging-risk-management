@@ -121,3 +121,59 @@ The findings are historical and model-dependent, and should not be interpreted a
 Quantitative Finance and Risk Management Research Project
 
 **Tools:** Python, Excel and GitHub
+
+## Empirical Results
+
+The final comparison uses 980 common daily observations from 1 November 2022 to 23 October 2026.
+
+### 1. Reliance Industries
+
+| Strategy | Annualised Volatility | Maximum Drawdown | VaR (95%) | ES (95%) |
+|---|---:|---:|---:|---:|
+| Unhedged | 20.558% | -27.176% | 1.986% | 2.748% |
+| Rolling NIFTY Futures (Net) | 16.620% | -21.627% | 1.562% | 2.171% |
+| ATM Protective Put (Net) | 19.018% | -24.754% | 1.761% | 2.436% |
+
+### 2. Diversified Equity Portfolio
+
+| Strategy | Annualised Volatility | Maximum Drawdown | VaR (95%) | ES (95%) |
+|---|---:|---:|---:|---:|
+| Unhedged | 12.124% | -21.446% | 1.241% | 1.712% |
+| Rolling NIFTY Futures (Net) | 8.050% | -14.752% | 0.814% | 1.109% |
+| ATM Protective Put (Net) | 10.103% | -11.500% | 0.985% | 1.408% |
+
+### Interpretation
+
+- Rolling futures hedging produced the largest reduction in annualised volatility for both portfolios.
+- For the diversified portfolio, ATM protective puts produced a smaller maximum drawdown than the futures strategy.
+- Futures hedging reduced both volatility and Expected Shortfall, demonstrating its effectiveness in managing portfolio risk.
+- Protective puts provided downside protection, but their effectiveness depended on strike selection and option premium costs.
+
+These findings are based on the specified historical sample and modelling assumptions. They do not guarantee future performance.
+
+
+## Visual Research Results
+
+The following figures summarise key findings from the historical risk analysis and simulation experiments.
+
+### Annualised Volatility Comparison
+
+![Annualised Volatility Comparison](outputs/charts/annualised_volatility_comparison.png)
+
+### Historical Value at Risk (95%)
+
+![Historical VaR Comparison](outputs/charts/historical_var_95_comparison.png)
+
+### Expected Shortfall (95%)
+
+![Historical ES Comparison](outputs/charts/historical_es_95_comparison.png)
+
+### Maximum Drawdown Comparison
+
+![Maximum Drawdown Comparison](outputs/charts/maximum_drawdown_comparison.png)
+
+### Block Bootstrap Analysis
+
+![Block Bootstrap Volatility Comparison](outputs/charts/block_bootstrap_all_strategies_volatility.png)
+
+![Block Bootstrap Expected Shortfall Comparison](outputs/charts/block_bootstrap_all_strategies_es.png)
