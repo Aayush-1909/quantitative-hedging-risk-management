@@ -25,6 +25,30 @@ The objective is to evaluate how different hedging strategies affect portfolio v
 6. Conduct historical stress testing and Monte Carlo simulations.
 7. Compare Gaussian simulation results with historical block bootstrap results.
 
+
+## Research Workflow
+
+The research follows a structured quantitative methodology:
+
+1. **Market Data Collection:** Obtain historical daily price data for Reliance Industries, NIFTY 50 and a diversified portfolio of seven Indian equities. Collect historical NIFTY futures and put-option data from NSE archives.
+
+2. **Data Preparation:** Clean and align market data, calculate daily returns, construct the equal-weighted portfolio and prepare continuous near-month futures data.
+
+3. **Baseline Risk Measurement:** Evaluate unhedged portfolios using annualised volatility, Value at Risk (VaR), Expected Shortfall (ES) and maximum drawdown.
+
+4. **Futures Hedging:** Estimate hedge ratios, implement rolling NIFTY futures hedges and evaluate gross and transaction-cost-adjusted performance.
+
+5. **Protective Put Hedging:** Select historical ATM, 2% OTM and 5% OTM put contracts. Model option values and evaluate hedging performance after estimated premiums and transaction costs.
+
+6. **Stress Testing:** Evaluate hedging strategies during historically adverse market periods.
+
+7. **Simulation:** Apply Gaussian Monte Carlo simulation and historical block bootstrap methods to examine potential portfolio risk under simulated market paths.
+
+8. **Comparative Evaluation:** Compare unhedged, futures-hedged and protective-put strategies using common observation periods and consistent risk measures.
+
+9. **Robustness Analysis:** Examine the sensitivity of results to transaction costs, option implied volatility and bootstrap block lengths.
+
+
 ## Methodology
 
 The research combines historical market data analysis, derivative pricing, portfolio risk measurement and simulation techniques.
