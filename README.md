@@ -207,12 +207,14 @@ The following figures summarise key findings from the historical risk analysis a
 ![Block Bootstrap Expected Shortfall Comparison](outputs/charts/block_bootstrap_all_strategies_es.png)
 
 
+
 ## Installation and Reproducibility
 
 ### Prerequisites
 
 - Python 3.10 or later
 - Git
+- Jupyter Notebook
 - Visual Studio Code (recommended)
 
 ### 1. Clone the Repository
@@ -222,13 +224,11 @@ git clone https://github.com/Aayush-1909/quantitative-hedging-risk-management.gi
 cd quantitative-hedging-risk-management
 ```
 
-### 2. Create a Virtual Environment
+### 2. Create and Activate a Virtual Environment
 
 ```bash
 python -m venv .venv
 ```
-
-### 3. Activate the Environment
 
 Windows PowerShell:
 
@@ -236,22 +236,47 @@ Windows PowerShell:
 .venv\Scripts\Activate.ps1
 ```
 
-### 4. Install Dependencies
+### 3. Install Dependencies
 
 ```bash
 python -m pip install -r requirements.txt
 ```
 
-### 5. Run the Analysis
+### 4. Data Sources
 
-The research scripts are available in the `src/` directory.
+The research uses the following data sources:
 
-Run individual scripts from the project root after ensuring their required input datasets are available.
+- Yahoo Finance: Historical daily prices for Reliance Industries, NIFTY 50 and the seven-stock portfolio.
+- NSE historical archives: NIFTY index futures and historical put-option contract data.
 
-For example:
+The repository contains processed datasets and research outputs used in the final analysis. The complete raw NSE options archive is not included because of its size.
 
-```bash
-python src/risk_analysis.py
-```
+To regenerate the full analysis, obtain the required raw market datasets and place them in the corresponding `data/raw/` directories.
 
-**Note:** The project uses historical market datasets and intermediate processed files. The complete raw options archive is not included in the repository because of its size. Some scripts therefore require the corresponding source datasets to be obtained and processed before execution.
+### 5. Research Execution Workflow
+
+The project is organised into the following stages:
+
+1. **Data Collection:** Use `notebooks/01_data_collection.ipynb` to download and prepare the underlying market data.
+2. **Futures Data Preparation:** Clean historical futures records, select near-month contracts, construct continuous futures data and apply historical lot-size and rollover adjustments.
+3. **Futures Hedging:** Execute the relevant scripts in `src/` to calculate daily and quarterly futures hedge positions and returns.
+4. **Protective Put Analysis:** Prepare historical options data, select contracts and evaluate protective put strategies.
+5. **Risk and Simulation Analysis:** Run the relevant scripts for historical risk measurement, stress testing, Monte Carlo simulation and block bootstrap analysis.
+6. **Final Comparison:** Run the final comparison and audit scripts after their required input datasets have been generated.
+
+Individual scripts depend on intermediate datasets produced by earlier stages. They should therefore be executed in the appropriate dependency order rather than run independently.
+
+### 6. Accessing Existing Research Results
+
+Previously generated research outputs are available in the repository:
+
+- `outputs/charts/` – Research visualisations.
+- `outputs/tables/` – Empirical results and risk comparisons.
+- `outputs/quantitative_hedging_workbook.xlsx` – Consolidated quantitative analysis.
+- `report/Quantitative_Hedging_Research_Report.docx` – Full research report.
+
+These files can be inspected without rerunning the complete analysis.
+
+### Reproducibility Note
+
+Some results depend on historical data availability, market contract specifications, modelling assumptions and estimated transaction costs. Re-running data downloads at a later date may produce differences from the archived research results.
